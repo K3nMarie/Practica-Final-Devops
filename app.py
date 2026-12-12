@@ -6,7 +6,7 @@ app = Flask(__name__)
 @app.route("/")
 def hello():
     return jsonify({
-        "message": "Hola Mundo",
+        "message": "Hola Mundo :)",
         "status": "success"
     })
 
